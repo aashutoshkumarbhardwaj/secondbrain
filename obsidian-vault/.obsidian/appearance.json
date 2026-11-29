@@ -25,7 +25,7 @@
     "editor:toggle-highlight",
     "editor:toggle-checklist"
   ],
-  "cssSnippets": ["clean-ui"],
+  "cssSnippets": ["cloud-design"],
   "theme": "obsidian",
   "theme-dark": "obsidian",
   "theme-light": "obsidian"

@@ -1,0 +1,133 @@
+filters:
+  and:
+    - file.hasTag("job-application")
+    - 'file.ext == "md"'
+
+formulas:
+  days_since_applied: 'if(applied_date, (today() - date(applied_date)).days, "")'
+  days_since_contact: 'if(last_contact, (today() - date(last_contact)).days, days_since_applied)'
+  is_stale: 'days_since_contact >= 7 && status == "Applied"'
+  followup_urgency: 'if(is_stale, if(days_since_contact >= 14, "🔴 Critical", "🟡 Due"), "🟢 Current")'
+  next_followup_date: 'if(last_contact, date(last_contact) + "7d", date(applied_date) + "7d")'
+  application_age: 'if(applied_date, (today() - date(applied_date)).days, "")'
+
+properties:
+  note.company:
+    displayName: Company
+  note.role:
+    displayName: Role
+  note.status:
+    displayName: Status
+  note.applied_date:
+    displayName: Applied Date
+  note.last_contact:
+    displayName: Last Contact
+  note.hiring_manager:
+    displayName: Hiring Manager
+  note.alumni_contact:
+    displayName: Alumni Contact
+  note.job_url:
+    displayName: Job URL
+  note.jd_summary:
+    displayName: JD Summary
+  note.cover_letter_hook:
+    displayName: Cover Letter Hook
+  note.follow_up_count:
+    displayName: Follow-ups Sent
+  note.next_action:
+    displayName: Next Action
+  note.priority:
+    displayName: Priority
+  formula.days_since_applied:
+    displayName: Days Since Applied
+  formula.days_since_contact:
+    displayName: Days Since Contact
+  formula.followup_urgency:
+    displayName: Urgency
+  formula.next_followup_date:
+    displayName: Next Follow-up
+  formula.application_age:
+    displayName: App Age (days)
+
+views:
+  - type: kanban
+    name: Application Pipeline
+    groupBy:
+      property: note.status
+      direction: ASC
+    groupOrder:
+      - "Research"
+      - "Applied"
+      - "Screening"
+      - "Interview"
+      - "Offer"
+      - "Rejected"
+      - "Withdrawn"
+    order:
+      - file.name
+      - note.company
+      - note.role
+      - formula.followup_urgency
+      - note.priority
+      - formula.next_followup_date
+    sort:
+      - property: formula.days_since_contact
+        direction: DESC
+      - property: note.priority
+        direction: DESC
+
+  - type: table
+    name: Stale Applications (Follow-up Needed)
+    filters:
+      and:
+        - 'status == "Applied"'
+        - 'formula.is_stale == true'
+    order:
+      - file.name
+      - note.company
+      - note.role
+      - formula.followup_urgency
+      - formula.days_since_contact
+      - note.hiring_manager
+      - note.alumni_contact
+      - note.next_action
+    sort:
+      - property: formula.days_since_contact
+        direction: DESC
+
+  - type: table
+    name: All Applications
+    order:
+      - file.name
+      - note.company
+      - note.role
+      - note.status
+      - formula.followup_urgency
+      - note.priority
+      - note.applied_date
+      - formula.days_since_contact
+      - note.follow_up_count
+      - formula.next_followup_date
+    sort:
+      - property: formula.days_since_contact
+        direction: DESC
+      - property: note.priority
+        direction: DESC
+
+  - type: table
+    name: This Week's Follow-ups
+    filters:
+      and:
+        - 'formula.next_followup_date <= today() + "7d"'
+        - 'status != "Offer"'
+        - 'status != "Rejected"'
+        - 'status != "Withdrawn"'
+    order:
+      - formula.next_followup_date
+      - note.company
+      - note.role
+      - formula.followup_urgency
+      - note.next_action
+    sort:
+      - property: formula.next_followup_date
+        direction: ASC
