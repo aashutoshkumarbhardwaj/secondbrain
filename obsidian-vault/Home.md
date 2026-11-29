@@ -207,3 +207,4 @@ tags: [home, command-center, dashboard]
 
 *Command Center v2.0 • Beautiful, connected, alive.*  
 *Last updated: {{date:YYYY-MM-DD HH:mm}} • Aether UI • `templates/home-dashboard.md`*
+<!-- Test sync: Sun Nov 29 21:16:03 UTC 2026 -->
