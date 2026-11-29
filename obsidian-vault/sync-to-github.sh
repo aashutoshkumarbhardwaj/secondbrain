@@ -21,14 +21,25 @@ git push origin main
 
 echo "✅ secondbrain repo synced"
 
-# 5. Also sync tablet's obsidian-vault folder
+# 5. Also sync tablet's obsidian-vault folder (safer: stash local changes, pull, restore)
 if [ -d "/mnt/sdcard/obsidian-vault" ]; then
     echo "📱 Syncing tablet vault..."
     cd /mnt/sdcard/obsidian-vault
+    
+    # Stash any local changes (including untracked files created by Obsidian)
+    git stash --include-untracked --quiet || true
+    
+    # Pull latest from remote
+    git pull --rebase origin main || true
+    
+    # Restore stashed changes (they'll merge on top of fresh remote)
+    git stash pop --quiet || true
+    
+    # Stage and commit any resulting changes
     git add -A
     git commit -m "tablet auto-sync: $(date '+%Y-%m-%d %H:%M')" || true
-    git pull --rebase origin main || true
     git push origin main || true
+    
     echo "✅ Tablet vault synced"
 else
     echo "⚠️ Tablet vault not found at /mnt/sdcard/obsidian-vault"
