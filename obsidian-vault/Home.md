@@ -108,7 +108,7 @@ tags: [home, command-center, dashboard]
 
 ---
 
-> [!multi-column] **🧠 QUICK CAPTURE & NAVIGATION**
+>> [!multi-column] **🧠 QUICK CAPTURE & NAVIGATION**
 >> [!example]+ **Create Now**
 >> - `Mod+Alt+t` → Insert Template
 >> - `Mod+Shift+d` → Today's Daily Note
@@ -127,6 +127,11 @@ tags: [home, command-center, dashboard]
 >> - [[lanes.md|🛤️ Lanes]] — Current build lanes
 >> - [[spine.md|🧬 Spine]] — Knowledge backbone
 >> - [[daily/2026-11-28.md|📅 Today's Note]] — Working document
+>> - [[goals/monthly/2026-12|🎯 Monthly Goal (Dec 2026)]] — North star
+>> - [[goals/weekly/2026-W48|📅 This Week (W48)]] — Sprint plan
+>> - [[learning/dsa/two-pointers-plan|🧠 Two Pointers Mastery]] — DSA pattern
+>> - [[learning/roadmap/ai-engineer|🤖 AI Engineer Roadmap]] — Learning track
+>> - [[learning/books/back-of-napkin|📖 Back of Napkin]] — Visual thinking
 
 ---
 
