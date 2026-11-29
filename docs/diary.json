@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {
+      "id": 1,
+      "action": "done",
+      "category": "Routine",
+      "priority": "high",
+      "title": "Morning deep work: Hydrogen project",
+      "note": "Woke up, tea, 90 min focused work on Hydrogen. All systems synced.",
+      "timestamp": "2026-11-29T06:05:14"
+    }
+  ]
+}
