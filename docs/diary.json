@@ -17,6 +17,15 @@
       "title": "DSA Session: Two Pointers + Sliding Window (3 problems)",
       "note": "LC 167, 125, 15 + approach templates + learning tips",
       "timestamp": "2026-11-29T15:19:49"
+    },
+    {
+      "id": 3,
+      "action": "done",
+      "category": "DSA",
+      "priority": "high",
+      "title": "LC 167: Two Sum II",
+      "note": "Two pointers on sorted array. l=0,r=n-1, move based on sum vs target. O(n)/O(1). 1-indexed output.",
+      "timestamp": "2026-11-29T19:04:37"
     }
   ]
 }
