@@ -29,5 +29,16 @@
   "templates": true,
   "workspaces": true,
   "workspaces-mobile": true,
-  "zettelkasten-prefixer": false
+  "zettelkasten-prefixer": false,
+  "global-search": true,
+  "outgoing-link": true,
+  "tag-pane": true,
+  "footnotes": false,
+  "properties": true,
+  "bookmarks": true,
+  "zk-prefixer": false,
+  "word-count": true,
+  "slides": false,
+  "bases": true,
+  "webviewer": false
 }
