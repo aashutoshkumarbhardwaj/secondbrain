@@ -61,24 +61,24 @@
 
 ### **Week 1 (Days 1–7): Setup + Launch**
 - [ ] Ad account audit / fresh setup
-- [ ] Meta Pixel + Events (ViewContent, AddToCart, Purchase)
-- [ ] Product Catalog sync (Shopify/WooCommerce/CSV)
-- [ ] Audiences: Broad (interest), Lookalike (1% purchasers), Retargeting (7/30d)
-- [ ] Campaign structure: **Sales → Advantage+ Shopping** (recommended)
-- [ ] Creative batch 1: 20 images + 10 videos (lifestyle, product, UGC-style)
-- [ ] Launch 3 ad sets × 3 creatives each = 9 ads live
-- [ ] Organic: 7 Reels + 7 Posts scheduled
+- [ ] Meta Pixel + Events (ViewContent, AddToCart, Purchase, InitiateCheckout)
+- [ ] Product Catalog sync (Shopify: fyneshyt.in → auto-sync)
+- [ ] Audiences: Broad (streetwear, utility fashion, outdoor), Lookalike (1% purchasers), Retargeting (7/30d site visitors, cart abandoners)
+- [ ] Campaign structure: **Sales → Advantage+ Shopping Campaign (ASC)** + **Manual: Cargo Pants + Footwear separate ad sets**
+- [ ] Creative batch 1: 20 images + 10 videos (Cargo pants lifestyle, Footwear on-foot, Jacket layering, Tracksuit fits)
+- [ ] Launch: ASC (broad) + 2 manual ad sets (Cargo, Footwear) × 3 creatives each
+- [ ] Organic: 7 Reels + 7 Posts scheduled (product focus + UGC style)
 
 ### **Week 2 (Days 8–15): Optimize + Scale**
-- [ ] Daily: Kill losers (CPA > target), scale winners (budget +20%/day)
-- [ ] Creative batch 2: 20 images + 10 videos (winning hooks/angles)
-- [ ] Refresh audiences: expand LLA to 3%, add engagement retargeting
-- [ ] Organic: 8 Reels + 8 Posts (UGC reposts, behind-the-scenes, offers)
+- [ ] Daily: Kill losers (CPA > ₹500), scale winners (budget +20%/day, max ₹8k/day)
+- [ ] Creative batch 2: 20 images + 10 videos (winning hooks: utility fit, fabric close-up, earth tones)
+- [ ] Refresh audiences: expand LLA to 3%, add engagement retargeting (Reel viewers 3s+)
+- [ ] Organic: 8 Reels + 8 Posts (customer photos, behind-the-scenes, packing videos, restock alerts)
 - [ ] Mid-campaign report (Day 7) + Final report (Day 15)
 
 ---
 
-## 🎨 **Creative Specs (AI-Generated)**
+## 🎨 **Creative Specs (AI-Generated — Fyneshyt Specific)**
 
 | Format | Count | Specs | Use Case |
 |--------|-------|-------|----------|
@@ -86,7 +86,14 @@
 | **Reels/Video** | 20 | 1080×1920, 9:16, ≤30s | Reels ads, organic Reels |
 | **Story Assets** | 10 | 1080×1920 | Story ads, organic Stories |
 
-**Hooks to test:** "POV: Unboxing", "3 ways to style", "Fabric close-up", "Price reveal", "Limited drop"
+**Fyneshyt Hooks to Test:**
+- "POV: Packing for a trip with only Fyneshyt cargos"
+- "3 ways to style the Panel Cargo (office → gym → drinks)"
+- "Fabric close-up: Why 280gsm cotton twill matters"
+- "Unboxing the Yard 6 — first wear test"
+- "Earth tones only: Sage, Olive, Sand, Coyote, Tan"
+- "Limited drop: Sherpa Tracksuit restock alert"
+- "Utility fit check: Pockets, zippers, adjustability"
 
 ---
 
