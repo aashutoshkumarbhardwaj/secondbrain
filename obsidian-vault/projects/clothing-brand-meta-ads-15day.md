@@ -1,4 +1,4 @@
-# Meta Ads & Organic Content Proposal — Clothing Brand (15 Days, Metro Cities)
+# Meta Ads & Organic Content Proposal — Fyneshyt (15 Days, Metro Cities)
 
 ## 📋 **Scope of Work**
 
@@ -9,6 +9,20 @@
 | **Creative Production** | AI-generated images & videos for ads + organic |
 | **Ad Account Setup** | Pixel, catalog, audiences, conversions |
 | **Reporting** | Daily dashboard + final 15-day report |
+
+---
+
+## 🎯 **Brand: Fyneshyt — Premium Streetwear/Utility**
+
+| Category | Products | Price Range |
+|----------|----------|-------------|
+| **Cargo/Utility Pants** | 6 variants (Panelled, Pleated, Parachute) | ₹1,420–₹1,480 |
+| **Footwear** | Yard 6, Club 1992, Paddock, Ripple 70, Aero 400, Court 66 | ₹1,640–₹1,960 |
+| **Outerwear** | Mountaineering Jacket, Zipper Jacket, Wool Pullover | ₹1,440–₹1,980 |
+| **Tracksuits/Fleece** | Corduroy, Hearth Fleece, Sherpa Lined | ₹1,480–₹2,960 |
+
+**AOV Target:** ₹1,800–₹2,200 | **Style:** Utility, cargo, streetwear, outdoor-inspired
+**USP:** Premium fabrics, functional design, earth-tone palette (sage, olive, sand, coyote, tan)
 
 ---
 
@@ -32,15 +46,14 @@
 
 | Component | Cost (INR) | Notes |
 |-----------|------------|-------|
-| **Ad Spend (Client Budget)** | **₹50,000–₹1,00,000** | Paid directly to Meta by client |
+| **Ad Spend (Client Budget)** | **₹75,000** | Paid directly to Meta by client (₹5k/day) |
 | **Management Fee** | **₹25,000** | 15-day campaign management |
 | **Creative Production (AI)** | **₹15,000** | 50 images + 30 videos (Reels/Ads) |
 | **Organic Content Calendar** | **₹10,000** | 30 posts + captions + hashtags |
 | **Setup & Pixel/Catalog** | **₹5,000** | One-time |
 | **Total (Excl. Ad Spend)** | **₹55,000** | **Your fee** |
 
-> **Client pays:** Ad spend (to Meta) + ₹55,000 (to you)
-> **Suggested ad spend:** ₹75,000 (₹5,000/day) for meaningful data
+> **Client pays:** Ad spend ₹75,000 (to Meta) + ₹55,000 (to you) = **₹1,30,000 total**
 
 ---
 
