@@ -1,0 +1,139 @@
+# Meta Ads & Organic Content Proposal — Clothing Brand (15 Days, Metro Cities)
+
+## 📋 **Scope of Work**
+
+| Service | Details |
+|---------|---------|
+| **Meta Ads Management** | Campaign setup, targeting, optimization, daily monitoring (15 days) |
+| **Organic Reels/Posts** | 15 Reels + 15 Feed posts (1/day each) |
+| **Creative Production** | AI-generated images & videos for ads + organic |
+| **Ad Account Setup** | Pixel, catalog, audiences, conversions |
+| **Reporting** | Daily dashboard + final 15-day report |
+
+---
+
+## 🎯 **Target: Metro Cities (15 Days)**
+
+| City | Population | Priority |
+|------|------------|----------|
+| Mumbai | 20M+ | 🔥 Primary |
+| Delhi NCR | 30M+ | 🔥 Primary |
+| Bangalore | 12M+ | 🔥 Primary |
+| Hyderabad | 10M+ | 🔥 Secondary |
+| Chennai | 10M+ | 🔥 Secondary |
+| Pune | 7M+ | 🔍 Test |
+| Kolkata | 14M+ | 🔍 Test |
+
+**Budget Split:** 60% Primary (Mum/Del/BLR) → 30% Secondary → 10% Test
+
+---
+
+## 💰 **Pricing (15 Days)**
+
+| Component | Cost (INR) | Notes |
+|-----------|------------|-------|
+| **Ad Spend (Client Budget)** | **₹50,000–₹1,00,000** | Paid directly to Meta by client |
+| **Management Fee** | **₹25,000** | 15-day campaign management |
+| **Creative Production (AI)** | **₹15,000** | 50 images + 30 videos (Reels/Ads) |
+| **Organic Content Calendar** | **₹10,000** | 30 posts + captions + hashtags |
+| **Setup & Pixel/Catalog** | **₹5,000** | One-time |
+| **Total (Excl. Ad Spend)** | **₹55,000** | **Your fee** |
+
+> **Client pays:** Ad spend (to Meta) + ₹55,000 (to you)
+> **Suggested ad spend:** ₹75,000 (₹5,000/day) for meaningful data
+
+---
+
+## 📦 **Deliverables Checklist**
+
+### **Week 1 (Days 1–7): Setup + Launch**
+- [ ] Ad account audit / fresh setup
+- [ ] Meta Pixel + Events (ViewContent, AddToCart, Purchase)
+- [ ] Product Catalog sync (Shopify/WooCommerce/CSV)
+- [ ] Audiences: Broad (interest), Lookalike (1% purchasers), Retargeting (7/30d)
+- [ ] Campaign structure: **Sales → Advantage+ Shopping** (recommended)
+- [ ] Creative batch 1: 20 images + 10 videos (lifestyle, product, UGC-style)
+- [ ] Launch 3 ad sets × 3 creatives each = 9 ads live
+- [ ] Organic: 7 Reels + 7 Posts scheduled
+
+### **Week 2 (Days 8–15): Optimize + Scale**
+- [ ] Daily: Kill losers (CPA > target), scale winners (budget +20%/day)
+- [ ] Creative batch 2: 20 images + 10 videos (winning hooks/angles)
+- [ ] Refresh audiences: expand LLA to 3%, add engagement retargeting
+- [ ] Organic: 8 Reels + 8 Posts (UGC reposts, behind-the-scenes, offers)
+- [ ] Mid-campaign report (Day 7) + Final report (Day 15)
+
+---
+
+## 🎨 **Creative Specs (AI-Generated)**
+
+| Format | Count | Specs | Use Case |
+|--------|-------|-------|----------|
+| **Static Images** | 40 | 1080×1080, 1080×1350 | Feed ads, carousel, catalog |
+| **Reels/Video** | 20 | 1080×1920, 9:16, ≤30s | Reels ads, organic Reels |
+| **Story Assets** | 10 | 1080×1920 | Story ads, organic Stories |
+
+**Hooks to test:** "POV: Unboxing", "3 ways to style", "Fabric close-up", "Price reveal", "Limited drop"
+
+---
+
+## 📊 **KPIs to Track**
+
+| Metric | Target (15 Days) |
+|--------|------------------|
+| **ROAS** | ≥ 2.5x (clothing avg) |
+| **CPA (Purchase)** | ≤ ₹500 (metro) |
+| **CTR** | ≥ 1.5% |
+| **CPM** | ₹150–300 (metro) |
+| **Organic Reach/Reel** | 5k+ views |
+| **Follower Growth** | +500–1k |
+
+---
+
+## ⚡ **What You Need From Client (Day 0)**
+
+1. **Ad Account Access** — Business Manager admin or pixel/code access
+2. **Product Feed** — Shopify/WooCommerce URL or CSV (images, prices, URLs)
+3. **Brand Assets** — Logo, brand colors, fonts, guidelines
+4. **Offer Details** — Launch discount, free shipping threshold, coupon codes
+5. **Target Audience Info** — Age, gender, interests (if any data)
+6. **Website Access** — For Pixel verification + UTM setup
+7. **Approval Process** — Creative sign-off timeline (24h max)
+
+---
+
+## 📅 **Your Daily Workflow (15 Days)**
+
+| Time | Task |
+|------|------|
+| **9:00 AM** | Check overnight metrics → pause losers, scale winners |
+| **10:00 AM** | Generate next day's creative batch (AI) |
+| **11:00 AM** | Schedule organic Reel + Post |
+| **2:00 PM** | Mid-day metric check → budget adjustments |
+| **6:00 PM** | Community management (comments/DMs) |
+| **9:00 PM** | Daily log → tomorrow's plan |
+
+---
+
+## 📝 **Contract Terms (Send to Client)**
+
+- **Duration:** 15 days (start date → start + 14 days)
+- **Fee:** ₹55,000 (50% advance, 50% on Day 15)
+- **Ad Spend:** Client pays Meta directly (you manage only)
+- **Revisions:** 2 rounds of creative revisions included
+- **Reporting:** Daily Slack/Email update + Final PDF report
+- **IP:** All creatives owned by client after payment
+- **Cancellation:** Non-refundable after Day 3 (setup done)
+
+---
+
+## 🚀 **Next Steps for You**
+
+1. **Send this doc** to client → get approval on fee + ad spend
+2. **Collect Day 0 items** (ad account, catalog, brand assets)
+3. **Set up workspace** — Meta Business Manager, Creative folder, Reporting template
+4. **Day 1:** Launch → optimize → report
+
+---
+
+*Template saved at: `secondbrain/projects/clothing-brand-meta-ads-15day.md`*
