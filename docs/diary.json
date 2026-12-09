@@ -26,6 +26,15 @@
       "title": "LC 167: Two Sum II",
       "note": "Two pointers on sorted array. l=0,r=n-1, move based on sum vs target. O(n)/O(1). 1-indexed output.",
       "timestamp": "2026-11-29T19:04:37"
+    },
+    {
+      "id": 4,
+      "action": "add",
+      "category": "Jobs",
+      "priority": "high",
+      "title": "5 job applications submitted",
+      "note": "LinkedIn, AngelList, Company websites",
+      "timestamp": "2026-12-09T15:50:40"
     }
   ]
 }
