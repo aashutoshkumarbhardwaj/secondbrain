@@ -1,0 +1,399 @@
+{
+  "two-pointers": [
+    {
+      "source": "leetcode",
+      "id": 167,
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "difficulty": "Easy",
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "leetcode",
+      "id": 125,
+      "slug": "valid-palindrome",
+      "url": "https://leetcode.com/problems/valid-palindrome/",
+      "difficulty": "Easy",
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "leetcode",
+      "id": 15,
+      "slug": "3sum",
+      "url": "https://leetcode.com/problems/3sum/",
+      "difficulty": "Medium",
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "leetcode",
+      "id": 11,
+      "slug": "container-with-most-water",
+      "url": "https://leetcode.com/problems/container-with-most-water/",
+      "difficulty": "Medium",
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "leetcode",
+      "id": 42,
+      "slug": "trapping-rain-water",
+      "url": "https://leetcode.com/problems/trapping-rain-water/",
+      "difficulty": "Hard",
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "leetcode",
+      "id": 80,
+      "slug": "remove-duplicates-from-sorted-array-ii",
+      "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/",
+      "difficulty": "Medium",
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "leetcode",
+      "id": 283,
+      "slug": "move-zeroes",
+      "url": "https://leetcode.com/problems/move-zeroes/",
+      "difficulty": "Easy",
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "leetcode",
+      "id": 88,
+      "slug": "merge-sorted-array",
+      "url": "https://leetcode.com/problems/merge-sorted-array/",
+      "difficulty": "Easy",
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "codeforces",
+      "id": "1791C",
+      "name": "Prepend and Append",
+      "url": "https://codeforces.com/problemset/problem/1791/C",
+      "difficulty": "Easy",
+      "rating": 800,
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "codeforces",
+      "id": "1689A",
+      "name": "Lex String",
+      "url": "https://codeforces.com/problemset/problem/1689/A",
+      "difficulty": "Easy",
+      "rating": 800,
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "codeforces",
+      "id": "1746B",
+      "name": "Rebellion",
+      "url": "https://codeforces.com/problemset/problem/1746/B",
+      "difficulty": "Easy",
+      "rating": 800,
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "codeforces",
+      "id": "946A",
+      "name": "Make It Increasing",
+      "url": "https://codeforces.com/problemset/problem/946/A",
+      "difficulty": "Easy",
+      "rating": 800,
+      "pattern": "two-pointers"
+    },
+    {
+      "source": "codeforces",
+      "id": "1041C",
+      "name": "Zeitgestalt",
+      "url": "https://codeforces.com/problemset/problem/1041/C",
+      "difficulty": "Easy",
+      "rating": 800,
+      "pattern": "two-pointers"
+    }
+  ],
+  "sliding-window": [
+    {
+      "source": "leetcode",
+      "id": 209,
+      "slug": "minimum-size-subarray-sum",
+      "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "difficulty": "Medium",
+      "pattern": "sliding-window"
+    },
+    {
+      "source": "leetcode",
+      "id": 3,
+      "slug": "longest-substring-without-repeating-characters",
+      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "difficulty": "Hard",
+      "pattern": "sliding-window"
+    },
+    {
+      "source": "leetcode",
+      "id": 904,
+      "slug": "fruit-into-baskets",
+      "url": "https://leetcode.com/problems/fruit-into-baskets/",
+      "difficulty": "Medium",
+      "pattern": "sliding-window"
+    },
+    {
+      "source": "leetcode",
+      "id": 424,
+      "slug": "longest-repeating-character-replacement",
+      "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+      "difficulty": "Medium",
+      "pattern": "sliding-window"
+    },
+    {
+      "source": "leetcode",
+      "id": 1004,
+      "slug": "max-consecutive-one-iii",
+      "url": "https://leetcode.com/problems/max-consecutive-one-iii/",
+      "difficulty": "Medium",
+      "pattern": "sliding-window"
+    },
+    {
+      "source": "leetcode",
+      "id": 567,
+      "slug": "permutation-in-string",
+      "url": "https://leetcode.com/problems/permutation-in-string/",
+      "difficulty": "Medium",
+      "pattern": "sliding-window"
+    },
+    {
+      "source": "leetcode",
+      "id": 76,
+      "slug": "minimum-window-substring",
+      "url": "https://leetcode.com/problems/minimum-window-substring/",
+      "difficulty": "Hard",
+      "pattern": "sliding-window"
+    },
+    {
+      "source": "leetcode",
+      "id": 992,
+      "slug": "subarrays-with-k-different-integers",
+      "url": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+      "difficulty": "Hard",
+      "pattern": "sliding-window"
+    }
+  ],
+  "binary-search": [
+    {
+      "source": "leetcode",
+      "id": 33,
+      "slug": "search-in-rotated-sorted-array",
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "difficulty": "Medium",
+      "pattern": "binary-search"
+    },
+    {
+      "source": "leetcode",
+      "id": 162,
+      "slug": "find-peak-element",
+      "url": "https://leetcode.com/problems/find-peak-element/",
+      "difficulty": "Medium",
+      "pattern": "binary-search"
+    },
+    {
+      "source": "leetcode",
+      "id": 744,
+      "slug": "find-smallest-element-function-value",
+      "url": "https://leetcode.com/problems/find-smallest-element-function-value/",
+      "difficulty": "Medium",
+      "pattern": "binary-search"
+    },
+    {
+      "source": "leetcode",
+      "id": 374,
+      "slug": "binary-search",
+      "url": "https://leetcode.com/problems/binary-search/",
+      "difficulty": "Easy",
+      "pattern": "binary-search"
+    },
+    {
+      "source": "leetcode",
+      "id": 703,
+      "slug": "kth-largest-element-in-a-stream",
+      "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+      "difficulty": "Medium",
+      "pattern": "binary-search"
+    },
+    {
+      "source": "codeforces",
+      "id": "374C",
+      "name": "Guess the Number",
+      "url": "https://codeforces.com/problemset/problem/374/C",
+      "difficulty": "Easy",
+      "rating": 800,
+      "pattern": "binary-search"
+    },
+    {
+      "source": "codeforces",
+      "id": "1401C",
+      "name": "VeryGoodProblem",
+      "url": "https://codeforces.com/problemset/problem/1401/C",
+      "difficulty": "Medium",
+      "rating": 1700,
+      "pattern": "binary-search"
+    }
+  ],
+  "linked-list": [
+    {
+      "source": "leetcode",
+      "id": 206,
+      "slug": "reverse-linked-list",
+      "url": "https://leetcode.com/problems/reverse-linked-list/",
+      "difficulty": "Easy",
+      "pattern": "linked-list"
+    },
+    {
+      "source": "leetcode",
+      "id": 141,
+      "slug": "linked-list-cycle",
+      "url": "https://leetcode.com/problems/linked-list-cycle/",
+      "difficulty": "Easy",
+      "pattern": "linked-list"
+    },
+    {
+      "source": "leetcode",
+      "id": 21,
+      "slug": "merge-two-sorted-lists",
+      "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "difficulty": "Easy",
+      "pattern": "linked-list"
+    },
+    {
+      "source": "leetcode",
+      "id": 19,
+      "slug": "remove-nth-node-from-end-of-list",
+      "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "difficulty": "Medium",
+      "pattern": "linked-list"
+    },
+    {
+      "source": "leetcode",
+      "id": 160,
+      "slug": "intersection-of-two-linked-lists",
+      "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+      "difficulty": "Easy",
+      "pattern": "linked-list"
+    }
+  ],
+  "trees": [
+    {
+      "source": "leetcode",
+      "id": 144,
+      "slug": "binary-tree-preorder-traversal",
+      "url": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+      "difficulty": "Easy",
+      "pattern": "trees"
+    },
+    {
+      "source": "leetcode",
+      "id": 102,
+      "slug": "binary-tree-level-order-traversal",
+      "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+      "difficulty": "Medium",
+      "pattern": "trees"
+    },
+    {
+      "source": "leetcode",
+      "id": 98,
+      "slug": "validate-binary-search-tree",
+      "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+      "difficulty": "Medium",
+      "pattern": "trees"
+    },
+    {
+      "source": "leetcode",
+      "id": 46,
+      "slug": "permutations",
+      "url": "https://leetcode.com/problems/permutations/",
+      "difficulty": "Medium",
+      "pattern": "trees"
+    },
+    {
+      "source": "leetcode",
+      "id": 100,
+      "slug": "same-tree",
+      "url": "https://leetcode.com/problems/same-tree/",
+      "difficulty": "Easy",
+      "pattern": "trees"
+    }
+  ],
+  "heaps-priority": [
+    {
+      "source": "leetcode",
+      "id": 215,
+      "slug": "kth-largest-element-in-an-array",
+      "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+      "difficulty": "Medium",
+      "pattern": "heaps-priority"
+    },
+    {
+      "source": "leetcode",
+      "id": 23,
+      "slug": "merge-k-sorted-lists",
+      "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+      "difficulty": "Hard",
+      "pattern": "heaps-priority"
+    },
+    {
+      "source": "leetcode",
+      "id": 692,
+      "slug": "top-k-frequent-words",
+      "url": "https://leetcode.com/problems/top-k-frequent-words/",
+      "difficulty": "Medium",
+      "pattern": "heaps-priority"
+    },
+    {
+      "source": "leetcode",
+      "id": 347,
+      "slug": "top-k-frequent-elements",
+      "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "difficulty": "Medium",
+      "pattern": "heaps-priority"
+    }
+  ],
+  "graphs": [
+    {
+      "source": "leetcode",
+      "id": 133,
+      "slug": "clone-graph",
+      "url": "https://leetcode.com/problems/clone-graph/",
+      "difficulty": "Medium",
+      "pattern": "graphs"
+    },
+    {
+      "source": "leetcode",
+      "id": 200,
+      "slug": "number-of-islands",
+      "url": "https://leetcode.com/problems/number-of-islands/",
+      "difficulty": "Medium",
+      "pattern": "graphs"
+    },
+    {
+      "source": "leetcode",
+      "id": 207,
+      "slug": "course-schedule",
+      "url": "https://leetcode.com/problems/course-schedule/",
+      "difficulty": "Medium",
+      "pattern": "graphs"
+    },
+    {
+      "source": "leetcode",
+      "id": 743,
+      "slug": "network-delay-time",
+      "url": "https://leetcode.com/problems/network-delay-time/",
+      "difficulty": "Hard",
+      "pattern": "graphs"
+    },
+    {
+      "source": "leetcode",
+      "id": 210,
+      "slug": "course-schedule-ii",
+      "url": "https://leetcode.com/problems/course-schedule-ii/",
+      "difficulty": "Medium",
+      "pattern": "graphs"
+    }
+  ]
+}
