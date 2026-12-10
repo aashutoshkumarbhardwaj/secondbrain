@@ -1,0 +1,25 @@
+DSA TRACKING LOG - Aashutosh
+================================
+
+📅 Today: 2026-12-09
+
+## PROGRESS GRAPH
+[0/3] Problems solved
+
+## SOLUTION LOG
+| Platform | Problem | Type | Status |
+|----------|---------|------|--------|
+| LeetCode | Pending | Two Pointers | ❌ Not solved |
+| Codeforces | Pending | Sliding Window | ❌ Not solved |
+| CodeChef | Pending | Two Pointers | ❌ Not solved |
+
+## MILESTONE TRACKER
+✅ Two Pointers Basics: [ ]
+✅ Sliding Window Basics: [ ]
+✅ Medium Problems: [ ]
+✅ Hard Problems: [ ]
+
+## NOTES
+- Watch 1/2 Two Pointers videos completed
+- Need 1 more video
+- Next: Apply Two Pointers patterns to problems
