@@ -35,6 +35,15 @@
       "title": "5 job applications submitted",
       "note": "LinkedIn, AngelList, Company websites",
       "timestamp": "2026-12-09T15:50:40"
+    },
+    {
+      "id": 5,
+      "action": "add",
+      "category": "Reading",
+      "priority": "high",
+      "title": "Back of the Napkin up to page 70",
+      "note": "Visual thinking for system design - concrete examples of scaling problems",
+      "timestamp": "2026-12-11T22:26:00"
     }
   ]
 }
