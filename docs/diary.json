@@ -53,6 +53,15 @@
       "title": "Psychocybernetics article + weight study",
       "note": "Mindset and self-image - how perception shapes reality. The weight concept about mental models",
       "timestamp": "2026-12-11T22:26:13"
+    },
+    {
+      "id": 7,
+      "action": "add",
+      "category": "Study",
+      "priority": "high",
+      "title": "Neuroplasticity research: mental model rewiring",
+      "note": "",
+      "timestamp": "2026-12-11T22:26:37"
     }
   ]
 }
