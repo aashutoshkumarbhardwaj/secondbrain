@@ -1,0 +1,219 @@
+{
+  "courses_papers": {
+    "active_learning": [
+      {
+        "title": "Attention Is All You Need",
+        "authors": "Vaswani et al.",
+        "year": 2017,
+        "url": "https://arxiv.org/abs/1706.03762",
+        "tags": ["transformers", "attention", "foundational"],
+        "status": "pending",
+        "spine_connection": "Core architecture for all LLM work"
+      },
+      {
+        "title": "LangChain in Production",
+        "authors": "LangChain Team",
+        "year": 2024,
+        "url": "https://blog.langchain.dev/langchain-in-production/",
+        "tags": ["langchain", "production", "rag", "deployment"],
+        "status": "in_progress",
+        "spine_connection": "Directly builds HF Space RAG product"
+      },
+      {
+        "title": "RAGAS: Automated Evaluation of Retrieval Augmented Generation",
+        "authors": "Es et al.",
+        "year": 2023,
+        "url": "https://arxiv.org/abs/2309.15217",
+        "tags": ["rag", "evaluation", "metrics"],
+        "status": "pending",
+        "spine_connection": "Eval harness for HF Space RAG"
+      },
+      {
+        "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+        "authors": "Dettmers et al.",
+        "year": 2023,
+        "url": "https://arxiv.org/abs/2305.14314",
+        "tags": ["fine-tuning", "qlora", "peft", "efficiency"],
+        "status": "pending",
+        "spine_connection": "Future: custom models for hiring AI"
+      },
+      {
+        "title": "Multi-Interest Modeling with Disentangled Representations",
+        "authors": "Hesam Sheikh et al.",
+        "year": 2024,
+        "url": "https://arxiv.org/abs/2401.XXXXX",
+        "tags": ["recommender", "multi-interest", "disentanglement"],
+        "status": "pending",
+        "spine_connection": "Portfolio project: Multi-Interest Recommender"
+      }
+    ],
+    "parking_lot": [
+      {
+        "title": "Rust for Systems Programming",
+        "type": "course",
+        "url": "https://rust-book.cs.brown.edu/",
+        "reason": "Not on critical path for hiring",
+        "revisit_trigger": "Build lane clears; need systems depth"
+      },
+      {
+        "title": "Kubernetes & Distributed Systems",
+        "type": "course",
+        "url": "https://kubernetes.io/docs/tutorials/",
+        "reason": "Overkill for current projects",
+        "revisit_trigger": "Scaling need arises"
+      },
+      {
+        "title": "Compiler Design (LLVM)",
+        "type": "course",
+        "url": "https://llvm.org/docs/tutorial/",
+        "reason": "Academic interest only",
+        "revisit_trigger": "Curiosity spike; no deliverable"
+      },
+      {
+        "title": "Advanced Algorithms (MIT 6.046)",
+        "type": "course",
+        "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
+        "reason": "DSA prep covers 80%",
+        "revisit_trigger": "FAANG interview loop demands it"
+      }
+    ]
+  },
+  "books": {
+    "current": {
+      "title": "The Back of the Napkin",
+      "author": "Dan Roam",
+      "progress_chapter": 2,
+      "total_chapters": 6,
+      "spine_connection": "Visual thinking for system design & communication",
+      "notes_path": "learning/books/back-of-napkin.md"
+    },
+    "queue": [
+      {
+        "title": "Designing Data-Intensive Applications",
+        "author": "Martin Kleppmann",
+        "reason": "System design depth for AI products"
+      },
+      {
+        "title": "Building LLM Applications for Production",
+        "author": "Chip Huyen",
+        "reason": "Direct spine relevance"
+      }
+    ]
+  },
+  "tools_apis": {
+    "active": [
+      {
+        "name": "Hugging Face Spaces",
+        "purpose": "Deploy RAG + Gradio demos",
+        "tier": "free + GPU quota"
+      },
+      {
+        "name": "Chrome Web Store",
+        "purpose": "Distribute ATS Resume Optimizer",
+        "tier": "developer"
+      },
+      {
+        "name": "TickTick API",
+        "purpose": "Task sync + notifications",
+        "tier": "premium"
+      },
+      {
+        "name": "Notion API + ActivePieces",
+        "purpose": "Job application automation",
+        "tier": "free"
+      }
+    ],
+    "evaluating": [
+      {
+        "name": "Canva API",
+        "purpose": "Instagram Reel automation",
+        "tier": "developer"
+      },
+      {
+        "name": "FFmpeg + Whisper",
+        "purpose": "Video clipping pipeline",
+        "tier": "local"
+      }
+    ]
+  },
+  "content_platforms": {
+    "heyasu_tech": {
+      "platform": "Instagram",
+      "handle": "@heyasu.tech",
+      "focus": "Tech tips, job alerts, AI engineering",
+      "target_weekly": 4,
+      "current_week": 2
+    },
+    "inayatay_poetry": {
+      "platform": "Instagram",
+      "handle": "@inayatay",
+      "focus": "Shayari, Urdu poetry, aesthetics",
+      "target_weekly": 3,
+      "current_week": 2
+    },
+    "x_twitter": {
+      "platform": "X/Twitter",
+      "handle": "@aashutosh_krb",
+      "focus": "Thread + daily insights + project updates",
+      "target_weekly": 21,
+      "current_week": 12
+    }
+  },
+  "job_sources": {
+    "primary": [
+      "LinkedIn Jobs",
+      "Wellfound (AngelList)",
+      "Google Careers",
+      "freehire.xyz",
+      "Unstop",
+      "Hirist",
+      "Glassdoor",
+      "Indeed",
+      "Company career pages (Notion, ActivePieces, etc.)"
+    ],
+    "automation": {
+      "notion_activepieces": "Daily batch of 20 tailored applications",
+      "chrome_extension": "LinkedIn Easy Apply automation",
+      "gmail_triage": "Daily interview call detection"
+    }
+  },
+  "health_protocols": {
+    "workout": {
+      "target_per_week": 7,
+      "current_week": 5,
+      "routine": "Home strength + mobility, 45 min",
+      "tracking": "daily note scorecard"
+    },
+    "minoxidil": {
+      "target_per_day": 2,
+      "current_streak": 49,
+      "routine": "AM + PM, 1ml each",
+      "tracking": "daily note scorecard"
+    },
+    "skincare": {
+      "target_per_day": 2,
+      "current_streak": 49,
+      "routine": "AM: Cleanse + Moisturize + SPF | PM: Cleanse + Moisturize + De-puff",
+      "tracking": "daily note scorecard"
+    },
+    "sleep": {
+      "target_hours": 7.5,
+      "target_bedtime": "23:30",
+      "current_avg": 7,
+      "tracking": "daily note scorecard"
+    }
+  },
+  "dsa_curriculum": {
+    "current_pattern": "Two Pointers",
+    "week_started": "2026-11-24",
+    "problems_target_week": 15,
+    "problems_done_week": 12,
+    "next_pattern": "Sliding Window",
+    "resources": [
+      "NeetCode 150 (Two Pointers section)",
+      "Striver A2Z DSA Sheet",
+      "Codeforces 800-1000 rated (Two Pointers tag)",
+      "CodeChef Beginner Division"
+    ]
+  }
+}

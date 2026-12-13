@@ -7,22 +7,23 @@
 ## Lane Definitions
 
 ### 🟢 BUILD (Primary Focus — 70% Energy)
-**Current Assignment:** ATS Resume Optimizer Extension + Job Application Pipeline
-- **Deliverable:** Published Chrome Extension + 140 applications/week
+**Current Assignment:** Chrome Extension v1 submit + Second Brain HF Space RAG + Job Application Pipeline
+- **Deliverables:** Extension on Chrome Web Store + RAG deployed on HF Spaces + 140 applications/week
 - **Daily Time:** 4-6 hours (Morning project + Afternoon apps)
-- **Success Signal:** Extension live on Chrome Web Store; 20+ apps/day sustained
+- **Success Signal:** Extension live; RAG API responding; 20+ apps/day sustained
 
 **Next in Queue (Auto-promoted when Build completes):**
 1. Second Brain v2: Multi-modal RAG + Agent memory
 2. Full-Stack SaaS: AI-powered interview prep platform
+3. Multi-Interest Recommender (Portfolio project from paper)
 
 ---
 
 ### 📚 READING (Slow Burn — 15% Energy)
-**Current Assignment:** 1 Chapter/Paper per Week
-- **Week 1 (Nov 24-30):** CS224n Lecture 1-2 (Word Vectors, Word2Vec)
-- **Week 2 (Dec 1-7):** CS224n Lecture 3-4 (GloVe, Subword) + Paper: "LangChain in Production"
-- **Week 3 (Dec 8-14):** CS224n Lecture 5-6 (Transformers Intro) + Paper: "QLoRA"
+**Current Assignment:** CS224n Lectures 1-6 + Back of Napkin Ch 1-6 + 1 Paper/Week
+- **Week 1 (Nov 30-Dec 6):** CS224n L1-2 (Word Vectors, Word2Vec) + Back of Napkin Ch 1
+- **Week 2 (Dec 7-13):** CS224n L3-6 (GloVe, Subword, Transformers) + Back of Napkin Ch 2-3 + Paper: "LangChain in Production"
+- **Week 3 (Dec 14-20):** CS224n Transformers deep dive + Back of Napkin Ch 4-6 + Paper: "RAGAS / TruLens" + "QLoRA"
 - **Ongoing:** 1 paper from `resources.json → courses_papers.active_learning` per week
 
 **Rules:**
@@ -70,3 +71,21 @@
 | Any → Parking Lot | Human says "park X" or 4 weeks no progress | Move to Parking Lot, preserve bookmark |
 
 **Human always decides. Agent only suggests.**
+
+---
+
+## WEEK 49 STATUS (Dec 7-13)
+| Lane | Target | Status | Notes |
+|------|--------|--------|-------|
+| BUILD | Ext v1 submit + HF Space RAG scaffold + 140 apps | 🟡 In Progress | Ext Web Store prep done; HF Space scaffold started |
+| READING | CS224n L1-6 + Back of Napkin Ch 1-2 + 1 paper | 🟡 In Progress | L1-4 done; L5-6 + paper pending |
+| OPEN | Clipping tool setup + 1st batch clips | ⏳ Pending | Setup Wed, clips Sat |
+| PARKING LOT | 1 item review | ✅ Done | QLoRA surfaced for W50 |
+
+## WEEK 50 FOCUS (Dec 14-20)
+| Lane | Target | Priority |
+|------|--------|----------|
+| BUILD | Ext v1.1 fixes + HF Space RAG deploy + eval + 140 apps | 🔴 Critical |
+| READING | Transformers deep dive + RAGAS + QLoRA + Back of Napkin Ch 3-6 | 🟠 High |
+| OPEN | Clipping tool batch + content templates | 🟡 Medium |
+| PARKING LOT | Review Rust for systems depth | 🔵 Low |
