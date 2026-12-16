@@ -11,6 +11,9 @@
     {"id": 9, "action": "done", "category": "Jobs", "priority": "high", "title": "Jobs Applied Today", "note": "15-20 LinkedIn + AngelList applications submitted - tracking outreach metrics", "timestamp": "2026-12-12T12:00:00"},
     {"id": 10, "action": "done", "category": "Extension", "priority": "high", "title": "CHROME EXTENSION: LinkedIn Automation Update", "note": "Dropdown selectors fixed, verify-after-fill pattern working - publishing soon", "timestamp": "2026-12-12T14:00:00"},
     {"id": 11, "action": "add", "category": "HuggingFace", "priority": "medium", "title": "HF Spaces: ATS Optimizer Backend", "note": "FastAPI + LangChain pipeline ready for deployment - need to push to space", "timestamp": "2026-12-12T15:00:00"},
-    {"id": 12, "action": "add", "category": "YouTube", "priority": "high", "title": "Video: Two Pointers Deep Dive - NeetCode", "note": "TO-DO: Watch and take notes on optimized patterns for sliding window", "timestamp": "2026-12-12T16:00:00"}
+    {"id": 12, "action": "add", "category": "YouTube", "priority": "high", "title": "Video: Two Pointers Deep Dive - NeetCode", "note": "TO-DO: Watch and take notes on optimized patterns for sliding window", "timestamp": "2026-12-12T16:00:00"},
+    {"id": 13, "action": "done", "category": "DSA", "priority": "high", "title": "LeetCode 15: 3Sum problem solved", "note": "Optimized with two pointers after sorting. Reduced redundant triplets using skip logic. O(n^2) time.", "timestamp": "2026-12-16T07:30:00"},
+    {"id": 14, "action": "done", "category": "Jobs", "priority": "high", "title": "3 Full-Stack SDE applications sent today", "note": "Focus: fintech startups with React + Node. Waiting on 2 coding challenge responses.", "timestamp": "2026-12-16T09:15:00"},
+    {"id": 15, "action": "done", "category": "Coding", "priority": "high", "title": "GitHub PR merge for open-source utility library", "note": "Added 3 new hook functions. 2 reviews approved, merging to main branch today!", "timestamp": "2026-12-16T11:45:00"}
   ]
 }
